@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Javohir Movies</title>
+<link rel="stylesheet" href="style1.css">
+<link rel="stylesheet" href="script.js">
+</head>
+<body>
+
+<h1 style="text-align:center;color:#00ff88;">Javohir Movies</h1>
+
+<!-- HERO POSTERS GRID -->
+<div class="hero-grid">
+
+  <!-- Avatar -->
+  <div class="movie-hero" onclick="openMovie('movies/avatar.html')">
+    <a href="kinolani.html"><img src="filim .png" alt="Avatar"></a>
+    <div class="movie-title">Avatar</div>
+  </div>
+
+  <!-- Titanic -->
+  <div class="movie-hero" onclick="openMovie('movies/titanic.html')">
+     <a href="bitta.html">   <img src="Epic Fantasy Poster.png" alt="Epic Fantasy Kino Uzbek Tilida"></a>
+    <div class="movie-title">Epic Fantasy Kino Uzbek Tilida</div>
+  </div>
+
+  <!-- Lord of the Rings -->
+  <div class="movie-hero" onclick="openMovie('movies/lotr.html')">
+     <a href="The Lord of the Rings (2002) -  The final Battle (Of The Hornbur.mp4)"><img src="Снимок экрана 2026-03-16 222036.png" alt="Lord of the Rings"></a>
+    <div class="movie-title">Lord of the Rings</div>
+  </div>
+
+</div>
+
+<!-- MOVIE MODAL -->
+<div id="movieModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeMovie()">&times;</span>
+    <iframe id="movieFrame" src="" frameborder="0" allowfullscreen></iframe>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
